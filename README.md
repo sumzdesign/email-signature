@@ -27,5 +27,5 @@ Source design: Figma "🚨PORTFOLIO" › Email Signature (node 2125:197)
    - **Outlook:** Settings → Mail → Compose and reply → Email signature
 
 ## Notes
-- Neue Montreal shows only where it's installed; elsewhere it falls back to Helvetica/Arial.
+- Font: Helvetica Neue (Mac/iPhone), falling back to Helvetica, Arial (Windows) and the default sans-serif (Android).
 - Outlook for Windows shows only the GIF's first frame, which is the full logo.
