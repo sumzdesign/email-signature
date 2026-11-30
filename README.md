@@ -4,7 +4,7 @@ Source design: Figma "🚨PORTFOLIO" › Email Signature (node 2125:197)
 
 ## Files
 - `signature.html` — the signature (table layout, inline styles, email-safe)
-- `assets/logo.gif` — animated ring logo for email (162×68, shown at 81×34, ~56 KB, white background), made from the master below
+- `assets/logo.gif` — animated ring logo for email (142×60, shown at 71×30, ~45 KB, white background), made from the master below
 - `01-Assets/SUMZ Ring Logo.gif` — full-size master animation (500×210, 302 KB, don't use in email)
 
 ## Clickable links
